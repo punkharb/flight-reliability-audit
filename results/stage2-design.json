@@ -1,0 +1,73 @@
+{
+  "failed_reference_cells": {
+    "four": 4,
+    "three": 0
+  },
+  "labels": {
+    "10397": "ATL",
+    "11057": "CLT",
+    "11292": "DEN",
+    "11298": "DFW",
+    "12889": "LAS",
+    "12892": "LAX",
+    "12953": "LGA",
+    "13204": "MCO",
+    "13930": "ORD",
+    "14107": "PHX"
+  },
+  "method": "stage2-v1",
+  "minimum_reference_known_per_cell": 100,
+  "origin_ids": [
+    10397,
+    11298,
+    11292,
+    13930,
+    11057,
+    14107,
+    12892,
+    12889,
+    13204,
+    12953
+  ],
+  "period": "2024-01 to 2024-02",
+  "possible_cells": 6,
+  "scheme": "three",
+  "weights": [
+    {
+      "day_type": "weekday",
+      "departure_band": "00\u201310",
+      "reference_known": 68184,
+      "weight": 0.19134695526987094
+    },
+    {
+      "day_type": "weekday",
+      "departure_band": "10\u201316",
+      "reference_known": 95861,
+      "weight": 0.26901781179052414
+    },
+    {
+      "day_type": "weekday",
+      "departure_band": "16\u201324",
+      "reference_known": 100756,
+      "weight": 0.2827548079486554
+    },
+    {
+      "day_type": "weekend",
+      "departure_band": "00\u201310",
+      "reference_known": 23542,
+      "weight": 0.06606667284059753
+    },
+    {
+      "day_type": "weekend",
+      "departure_band": "10\u201316",
+      "reference_known": 33039,
+      "weight": 0.09271840981991766
+    },
+    {
+      "day_type": "weekend",
+      "departure_band": "16\u201324",
+      "reference_known": 34955,
+      "weight": 0.09809534233043439
+    }
+  ]
+}

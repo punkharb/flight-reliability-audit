@@ -1,0 +1,88 @@
+{
+  "comparison": {
+    "comparable_origins": 10,
+    "march": {
+      "cells_under_ref_threshold": 0,
+      "coverage_min": 1.0,
+      "empty_cells": 0,
+      "rank_changes": 3,
+      "rank_rho_raw_adjusted": 0.9636363636363635,
+      "unranked_origins": 0,
+      "worst_3_adjusted": [
+        "MCO",
+        "DFW",
+        "LAS"
+      ],
+      "worst_3_raw": [
+        "MCO",
+        "DFW",
+        "LAS"
+      ]
+    },
+    "reference": {
+      "cells_under_ref_threshold": 0,
+      "coverage_min": 1.0,
+      "empty_cells": 0,
+      "rank_changes": 4,
+      "rank_rho_raw_adjusted": 0.9757575757575757,
+      "unranked_origins": 0,
+      "worst_3_adjusted": [
+        "DEN",
+        "MCO",
+        "ORD"
+      ],
+      "worst_3_raw": [
+        "DEN",
+        "ORD",
+        "MCO"
+      ]
+    },
+    "temporal_rank_rho": {
+      "matched_raw": 0.5151515151515151,
+      "standardized": 0.6606060606060605
+    }
+  },
+  "frozen_design_sha256": "aca9d0d654ca60aad715f2e1b6299aa927391d7c96ff56f2bfa3c5a124f7e6e6",
+  "holdout": {
+    "all_cell_disruption_rate_exact_dedup": null,
+    "candidate_key_excess": 0,
+    "exact_duplicate_excess": 0,
+    "inputs": [
+      {
+        "csv": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_3.csv",
+        "month": "2024-03",
+        "rows": 591767,
+        "sha256": "e2c5021406f480e813a52a2ed795c251eb1169613da6a416daf88236db8c9013",
+        "source": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_3.zip"
+      }
+    ],
+    "invalid": 0,
+    "rows": 591767,
+    "unknown": 0
+  },
+  "reference": {
+    "all_cell_disruption_rate_exact_dedup": null,
+    "candidate_key_excess": 0,
+    "exact_duplicate_excess": 0,
+    "inputs": [
+      {
+        "csv": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv",
+        "month": "2024-01",
+        "rows": 547271,
+        "sha256": "fe089b45523f9d4ac0ccd0e176a543d274e914ee5ae5bd384dbaafc7dc06ebfd",
+        "source": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_1.zip"
+      },
+      {
+        "csv": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_2.csv",
+        "month": "2024-02",
+        "rows": 519221,
+        "sha256": "8463683d100504a97847497d2f2281008fd9add9639bf7436a9747032df15f9a",
+        "source": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_2.zip"
+      }
+    ],
+    "invalid": 0,
+    "rows": 1066492,
+    "unknown": 0
+  },
+  "scheme": "three"
+}

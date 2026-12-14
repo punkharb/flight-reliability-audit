@@ -1,0 +1,57 @@
+{
+  "baseline": {
+    "arrival_delay_rate_completed": 0.20030577366406602,
+    "cancelled": 23391,
+    "disruption_rate_known": 0.21969128694823778,
+    "diverted": 2462,
+    "kind": "all",
+    "known": 1066492,
+    "late": 208446,
+    "on_time": 832193,
+    "scheduled": 1066492,
+    "segment": "all",
+    "unknown": 0
+  },
+  "checks": {
+    "arr15_invalid_non_null": 0,
+    "arr15_missing_all": 25853,
+    "arr15_missing_completed": 0,
+    "arr15_vs_minutes_mismatch": 0,
+    "both_cancelled_diverted": 0,
+    "carriers": 15,
+    "departure_2400": 0,
+    "duplicate_candidate_key_groups": 0,
+    "excess_rows": 0,
+    "first_date": "2024-01-01",
+    "invalid_departure_time": 0,
+    "invalid_status_flags": 0,
+    "last_date": "2024-02-29",
+    "missing_candidate_key": 0,
+    "n": 1066492,
+    "observed_dates": 60,
+    "origins": 334
+  },
+  "method": "stage1-v1",
+  "months": [
+    {
+      "csv": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv",
+      "month": "2024-01",
+      "rows": 547271,
+      "sha256": "fe089b45523f9d4ac0ccd0e176a543d274e914ee5ae5bd384dbaafc7dc06ebfd",
+      "source": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_1.zip"
+    },
+    {
+      "csv": "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_2.csv",
+      "month": "2024-02",
+      "rows": 519221,
+      "sha256": "8463683d100504a97847497d2f2281008fd9add9639bf7436a9747032df15f9a",
+      "source": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_2.zip"
+    }
+  ],
+  "software": {
+    "matplotlib": "3.10.8",
+    "pandas": "2.2.3",
+    "python": "3.12.16",
+    "sqlite": "3.53.1"
+  }
+}
